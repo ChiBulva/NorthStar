@@ -51,12 +51,9 @@ cp /path/to/NorthStar/AGENTS.md .
 ```
 
 ### From GitHub
-
-Replace `OWNER/NorthStar` with the published repository path:
-
 ```bash
 tmpdir=$(mktemp -d)
-curl -L https://github.com/OWNER/NorthStar/archive/refs/heads/main.tar.gz \
+curl -L https://github.com/ChiBulva/NorthStar/archive/refs/heads/main.tar.gz \
   | tar -xz --strip-components=1 -C "$tmpdir"
 cp -R "$tmpdir/ns" .
 cp "$tmpdir/AGENTS.md" .
